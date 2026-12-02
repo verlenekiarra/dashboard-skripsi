@@ -96,6 +96,9 @@ section[data-testid="stSidebar"] [class*="st-key-navparent_open"] button:after {
 .card-pill { display:inline-block; padding:.2rem .5rem; border-radius:5px; background:var(--surface-2); color:var(--muted); font-size:.66rem; font-weight:700; }
 .theme-warning { --card-accent:var(--yellow); } .theme-danger { --card-accent:var(--coral); }
 .note-box { margin:1.25rem 0; padding:.85rem 1rem; border:1px solid var(--border); border-left:4px solid var(--cyan); border-radius:0 10px 10px 0; background:var(--surface-2); color:var(--text); font-size:.83rem; }
+.stToast { background:#b42318 !important; border:1px solid #8f1d14 !important; border-radius:12px !important; box-shadow:0 14px 30px rgba(143,29,20,.28) !important; }
+.stToast, .stToast p, .stToast span, .stToast [data-testid="stMarkdownContainer"] { color:#fff !important; }
+.stToast svg { color:#fff !important; fill:#fff !important; }
 div[data-testid="stForm"] { padding:1.35rem; }
 .stButton>button, .stFormSubmitButton>button { min-height:44px; border:0; border-radius:8px; background:var(--primary); color:#fff !important; font-weight:800; transition:transform .18s ease, background .18s ease, box-shadow .18s ease; }
 .stButton>button p, .stButton>button span, .stFormSubmitButton>button p, .stFormSubmitButton>button span { color:inherit !important; }

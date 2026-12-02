@@ -134,5 +134,5 @@ def render_data_management(data: pd.DataFrame, role: str) -> None:
                 _delete_fact_dialog(engine, selected_ticker, selected_year)
             except (OSError, ValueError, RuntimeError, SQLAlchemyError) as exc:
                 st.error(f"Delete failed. Database DELETE permission may not be available: {exc}")
-
+    
     st.dataframe(rows, width="stretch", hide_index=True)
